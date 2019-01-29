@@ -1,0 +1,76 @@
+{
+  "name": "rimas",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Nha Kaderno di Rimas.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/w2s2k/rimas.git"
+  },
+  "bugs": {
+    "url": "https://github.com/w2s2k/rimas/issues"
+  },
+  "keywords": [
+    "music",
+    "lyric",
+    "book"
+  ],
+  "license": "MIT",
+  "author": "Shrink <support@shrink.io> (https://shrink.io)",
+  "homepage": "https://morabeza.world",
+  "contributors": [
+    "Wilson Silva <wilson.silva@shrink.io>"
+  ],
+  "dependencies": {
+    "@material-ui/core": "^3.8.1",
+    "@material-ui/icons": "^3.0.1",
+    "capitalize": "^2.0.0",
+    "classnames": "^2.2.6",
+    "firebase": "^5.7.2",
+    "jquery": "^3.3.1",
+    "moment": "^2.23.0",
+    "react": "v16.7.0",
+    "react-device-detect": "^1.6.1",
+    "react-dom": "v16.7.0",
+    "react-geolocated": "^2.4.0",
+    "react-mapbox-gl": "^4.0.2",
+    "react-redux": "^6.0.0",
+    "react-router-dom": "^4.3.1",
+    "react-scripts": "2.1.1",
+    "react-scroll-shadow": "^2.0.2",
+    "react-social-login-buttons": "^2.3.0",
+    "recompose": "^0.30.0",
+    "redux": "^4.0.1",
+    "redux-logger": "^3.0.6",
+    "styled-components": "^4.1.3"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "deploy": "yarn build && firebase deploy",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "story": "start-storybook -p 9009 -s public",
+    "build-storybook": "build-storybook -s public",
+    "release:major": "changelog -M && git add CHANGELOG.md && git commit -m 'updated CHANGELOG.md' && npm version major && git push origin && git push origin --tags && yarn deploy",
+    "release:minor": "changelog -m && git add CHANGELOG.md && git commit -m 'updated CHANGELOG.md' && npm version minor && git push origin && git push origin --tags && yarn deploy",
+    "release:patch": "changelog -p && git add CHANGELOG.md && git commit -m 'updated CHANGELOG.md' && npm version patch && git push origin && git push origin --tags && yarn deploy"
+  },
+  "eslintConfig": {
+    "extends": "react-app"
+  },
+  "browserslist": [
+    ">0.2%",
+    "not dead",
+    "not ie <= 11",
+    "not op_mini all"
+  ],
+  "devDependencies": {
+    "@babel/core": "^7.2.0",
+    "@storybook/addon-actions": "^4.0.12",
+    "@storybook/addon-links": "^4.0.12",
+    "@storybook/addons": "^4.0.12",
+    "@storybook/react": "^4.0.12",
+    "generate-changelog": "^1.7.1"
+  }
+}

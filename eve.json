@@ -1,0 +1,10 @@
+{
+  "type": "client",
+  "name": "rimas",
+  "description": "Caderno de Rimas",
+  "author": "Shrinkg",
+  "plataform": "nodeJs",
+  "framework": "reactJs",
+  "repo": "https://github.com/w2s2k/rimas.git",
+  "version": "0.1.0"
+}
